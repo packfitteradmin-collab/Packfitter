@@ -14,6 +14,221 @@
       "source": "/tarantula-archery-full-length-armguard.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/aircanada-30l-backpack.html",
+      "destination": "/air-canada-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/aircanada-40l-backpack.html",
+      "destination": "/air-canada-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/alaska-30l-backpack.html",
+      "destination": "/alaska-airlines-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/alaska-40l-backpack.html",
+      "destination": "/alaska-airlines-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/american-25l-backpack.html",
+      "destination": "/american-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/american-30l-backpack.html",
+      "destination": "/american-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/american-35l-backpack.html",
+      "destination": "/american-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/american-40l-backpack.html",
+      "destination": "/american-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/american-45l-backpack.html",
+      "destination": "/american-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/american-50l-backpack.html",
+      "destination": "/american-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/delta-25l-backpack.html",
+      "destination": "/delta-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/delta-30l-backpack.html",
+      "destination": "/delta-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/delta-35l-backpack.html",
+      "destination": "/delta-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/delta-40l-backpack.html",
+      "destination": "/delta-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/delta-45l-backpack.html",
+      "destination": "/delta-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/delta-50l-backpack.html",
+      "destination": "/delta-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/easyjet-25l-backpack.html",
+      "destination": "/easyjet-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/easyjet-30l-backpack.html",
+      "destination": "/easyjet-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/easyjet-35l-backpack.html",
+      "destination": "/easyjet-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/easyjet-40l-backpack.html",
+      "destination": "/easyjet-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/easyjet-45l-backpack.html",
+      "destination": "/easyjet-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/frontier-30l-backpack.html",
+      "destination": "/frontier-carry-on-rules.html",
+      "permanent": true
+    },
+    {
+      "source": "/frontier-40l-backpack.html",
+      "destination": "/frontier-carry-on-rules.html",
+      "permanent": true
+    },
+    {
+      "source": "/jetblue-30l-backpack.html",
+      "destination": "/jetblue-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/jetblue-40l-backpack.html",
+      "destination": "/jetblue-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/ryanair-25l-backpack.html",
+      "destination": "/ryanair-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/ryanair-30l-backpack.html",
+      "destination": "/ryanair-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/ryanair-35l-backpack.html",
+      "destination": "/ryanair-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/ryanair-40l-backpack.html",
+      "destination": "/ryanair-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/ryanair-45l-backpack.html",
+      "destination": "/ryanair-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/southwest-25l-backpack.html",
+      "destination": "/southwest-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/southwest-30l-backpack.html",
+      "destination": "/southwest-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/southwest-35l-backpack.html",
+      "destination": "/southwest-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/southwest-40l-backpack.html",
+      "destination": "/southwest-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/southwest-45l-backpack.html",
+      "destination": "/southwest-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/spirit-30l-backpack.html",
+      "destination": "/airline-carry-on-rules.html",
+      "permanent": true
+    },
+    {
+      "source": "/spirit-40l-backpack.html",
+      "destination": "/airline-carry-on-rules.html",
+      "permanent": true
+    },
+    {
+      "source": "/united-25l-backpack.html",
+      "destination": "/united-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/united-30l-backpack.html",
+      "destination": "/united-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/united-35l-backpack.html",
+      "destination": "/united-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/united-40l-backpack.html",
+      "destination": "/united-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/united-45l-backpack.html",
+      "destination": "/united-carry-on-guides.html",
+      "permanent": true
+    },
+    {
+      "source": "/united-50l-backpack.html",
+      "destination": "/united-carry-on-guides.html",
+      "permanent": true
     }
   ]
 }
